@@ -1,0 +1,1502 @@
+{
+  "Warangal Urban_paddy_1": {
+    "farmerCount": 43
+  },
+  "Warangal Urban_paddy_2": {
+    "farmerCount": 50
+  },
+  "Warangal Urban_paddy_3": {
+    "farmerCount": 12
+  },
+  "Warangal Urban_paddy_4": {
+    "farmerCount": 39
+  },
+  "Warangal Urban_cotton_1": {
+    "farmerCount": 13
+  },
+  "Warangal Urban_cotton_2": {
+    "farmerCount": 41
+  },
+  "Warangal Urban_cotton_3": {
+    "farmerCount": 17
+  },
+  "Warangal Urban_cotton_4": {
+    "farmerCount": 17
+  },
+  "Warangal Urban_maize_1": {
+    "farmerCount": 31
+  },
+  "Warangal Urban_maize_2": {
+    "farmerCount": 18
+  },
+  "Warangal Urban_maize_3": {
+    "farmerCount": 32
+  },
+  "Warangal Urban_maize_4": {
+    "farmerCount": 40
+  },
+  "Warangal Urban_turmeric_1": {
+    "farmerCount": 39
+  },
+  "Warangal Urban_turmeric_2": {
+    "farmerCount": 29
+  },
+  "Warangal Urban_turmeric_3": {
+    "farmerCount": 34
+  },
+  "Warangal Urban_turmeric_4": {
+    "farmerCount": 43
+  },
+  "Warangal Urban_red_chilli_1": {
+    "farmerCount": 50
+  },
+  "Warangal Urban_red_chilli_2": {
+    "farmerCount": 29
+  },
+  "Warangal Urban_red_chilli_3": {
+    "farmerCount": 38
+  },
+  "Warangal Urban_red_chilli_4": {
+    "farmerCount": 51
+  },
+  "Warangal Rural_paddy_1": {
+    "farmerCount": 20
+  },
+  "Warangal Rural_paddy_2": {
+    "farmerCount": 26
+  },
+  "Warangal Rural_paddy_3": {
+    "farmerCount": 31
+  },
+  "Warangal Rural_paddy_4": {
+    "farmerCount": 32
+  },
+  "Warangal Rural_cotton_1": {
+    "farmerCount": 41
+  },
+  "Warangal Rural_cotton_2": {
+    "farmerCount": 41
+  },
+  "Warangal Rural_cotton_3": {
+    "farmerCount": 29
+  },
+  "Warangal Rural_cotton_4": {
+    "farmerCount": 47
+  },
+  "Warangal Rural_maize_1": {
+    "farmerCount": 44
+  },
+  "Warangal Rural_maize_2": {
+    "farmerCount": 34
+  },
+  "Warangal Rural_maize_3": {
+    "farmerCount": 16
+  },
+  "Warangal Rural_maize_4": {
+    "farmerCount": 35
+  },
+  "Warangal Rural_turmeric_1": {
+    "farmerCount": 31
+  },
+  "Warangal Rural_turmeric_2": {
+    "farmerCount": 39
+  },
+  "Warangal Rural_turmeric_3": {
+    "farmerCount": 44
+  },
+  "Warangal Rural_turmeric_4": {
+    "farmerCount": 18
+  },
+  "Warangal Rural_red_chilli_1": {
+    "farmerCount": 19
+  },
+  "Warangal Rural_red_chilli_2": {
+    "farmerCount": 48
+  },
+  "Warangal Rural_red_chilli_3": {
+    "farmerCount": 43
+  },
+  "Warangal Rural_red_chilli_4": {
+    "farmerCount": 36
+  },
+  "Hanamkonda_paddy_1": {
+    "farmerCount": 32
+  },
+  "Hanamkonda_paddy_2": {
+    "farmerCount": 29
+  },
+  "Hanamkonda_paddy_3": {
+    "farmerCount": 18
+  },
+  "Hanamkonda_paddy_4": {
+    "farmerCount": 35
+  },
+  "Hanamkonda_cotton_1": {
+    "farmerCount": 24
+  },
+  "Hanamkonda_cotton_2": {
+    "farmerCount": 19
+  },
+  "Hanamkonda_cotton_3": {
+    "farmerCount": 24
+  },
+  "Hanamkonda_cotton_4": {
+    "farmerCount": 44
+  },
+  "Hanamkonda_maize_1": {
+    "farmerCount": 43
+  },
+  "Hanamkonda_maize_2": {
+    "farmerCount": 39
+  },
+  "Hanamkonda_maize_3": {
+    "farmerCount": 31
+  },
+  "Hanamkonda_maize_4": {
+    "farmerCount": 49
+  },
+  "Hanamkonda_turmeric_1": {
+    "farmerCount": 13
+  },
+  "Hanamkonda_turmeric_2": {
+    "farmerCount": 47
+  },
+  "Hanamkonda_turmeric_3": {
+    "farmerCount": 30
+  },
+  "Hanamkonda_turmeric_4": {
+    "farmerCount": 21
+  },
+  "Hanamkonda_red_chilli_1": {
+    "farmerCount": 43
+  },
+  "Hanamkonda_red_chilli_2": {
+    "farmerCount": 50
+  },
+  "Hanamkonda_red_chilli_3": {
+    "farmerCount": 41
+  },
+  "Hanamkonda_red_chilli_4": {
+    "farmerCount": 36
+  },
+  "Kazipet_paddy_1": {
+    "farmerCount": 43
+  },
+  "Kazipet_paddy_2": {
+    "farmerCount": 21
+  },
+  "Kazipet_paddy_3": {
+    "farmerCount": 35
+  },
+  "Kazipet_paddy_4": {
+    "farmerCount": 45
+  },
+  "Kazipet_cotton_1": {
+    "farmerCount": 46
+  },
+  "Kazipet_cotton_2": {
+    "farmerCount": 33
+  },
+  "Kazipet_cotton_3": {
+    "farmerCount": 49
+  },
+  "Kazipet_cotton_4": {
+    "farmerCount": 13
+  },
+  "Kazipet_maize_1": {
+    "farmerCount": 25
+  },
+  "Kazipet_maize_2": {
+    "farmerCount": 22
+  },
+  "Kazipet_maize_3": {
+    "farmerCount": 51
+  },
+  "Kazipet_maize_4": {
+    "farmerCount": 23
+  },
+  "Kazipet_turmeric_1": {
+    "farmerCount": 46
+  },
+  "Kazipet_turmeric_2": {
+    "farmerCount": 22
+  },
+  "Kazipet_turmeric_3": {
+    "farmerCount": 33
+  },
+  "Kazipet_turmeric_4": {
+    "farmerCount": 29
+  },
+  "Kazipet_red_chilli_1": {
+    "farmerCount": 28
+  },
+  "Kazipet_red_chilli_2": {
+    "farmerCount": 23
+  },
+  "Kazipet_red_chilli_3": {
+    "farmerCount": 48
+  },
+  "Kazipet_red_chilli_4": {
+    "farmerCount": 39
+  },
+  "Geesugonda_paddy_1": {
+    "farmerCount": 29
+  },
+  "Geesugonda_paddy_2": {
+    "farmerCount": 42
+  },
+  "Geesugonda_paddy_3": {
+    "farmerCount": 32
+  },
+  "Geesugonda_paddy_4": {
+    "farmerCount": 49
+  },
+  "Geesugonda_cotton_1": {
+    "farmerCount": 32
+  },
+  "Geesugonda_cotton_2": {
+    "farmerCount": 24
+  },
+  "Geesugonda_cotton_3": {
+    "farmerCount": 12
+  },
+  "Geesugonda_cotton_4": {
+    "farmerCount": 39
+  },
+  "Geesugonda_maize_1": {
+    "farmerCount": 12
+  },
+  "Geesugonda_maize_2": {
+    "farmerCount": 17
+  },
+  "Geesugonda_maize_3": {
+    "farmerCount": 25
+  },
+  "Geesugonda_maize_4": {
+    "farmerCount": 33
+  },
+  "Geesugonda_turmeric_1": {
+    "farmerCount": 15
+  },
+  "Geesugonda_turmeric_2": {
+    "farmerCount": 34
+  },
+  "Geesugonda_turmeric_3": {
+    "farmerCount": 17
+  },
+  "Geesugonda_turmeric_4": {
+    "farmerCount": 40
+  },
+  "Geesugonda_red_chilli_1": {
+    "farmerCount": 18
+  },
+  "Geesugonda_red_chilli_2": {
+    "farmerCount": 42
+  },
+  "Geesugonda_red_chilli_3": {
+    "farmerCount": 37
+  },
+  "Geesugonda_red_chilli_4": {
+    "farmerCount": 29
+  },
+  "Karimnagar_paddy_1": {
+    "farmerCount": 17
+  },
+  "Karimnagar_paddy_2": {
+    "farmerCount": 30
+  },
+  "Karimnagar_paddy_3": {
+    "farmerCount": 45
+  },
+  "Karimnagar_paddy_4": {
+    "farmerCount": 26
+  },
+  "Karimnagar_cotton_1": {
+    "farmerCount": 19
+  },
+  "Karimnagar_cotton_2": {
+    "farmerCount": 43
+  },
+  "Karimnagar_cotton_3": {
+    "farmerCount": 21
+  },
+  "Karimnagar_cotton_4": {
+    "farmerCount": 29
+  },
+  "Karimnagar_maize_1": {
+    "farmerCount": 17
+  },
+  "Karimnagar_maize_2": {
+    "farmerCount": 40
+  },
+  "Karimnagar_maize_3": {
+    "farmerCount": 28
+  },
+  "Karimnagar_maize_4": {
+    "farmerCount": 14
+  },
+  "Karimnagar_turmeric_1": {
+    "farmerCount": 18
+  },
+  "Karimnagar_turmeric_2": {
+    "farmerCount": 43
+  },
+  "Karimnagar_turmeric_3": {
+    "farmerCount": 50
+  },
+  "Karimnagar_turmeric_4": {
+    "farmerCount": 30
+  },
+  "Karimnagar_red_chilli_1": {
+    "farmerCount": 24
+  },
+  "Karimnagar_red_chilli_2": {
+    "farmerCount": 26
+  },
+  "Karimnagar_red_chilli_3": {
+    "farmerCount": 36
+  },
+  "Karimnagar_red_chilli_4": {
+    "farmerCount": 42
+  },
+  "Choppadandi_paddy_1": {
+    "farmerCount": 51
+  },
+  "Choppadandi_paddy_2": {
+    "farmerCount": 41
+  },
+  "Choppadandi_paddy_3": {
+    "farmerCount": 46
+  },
+  "Choppadandi_paddy_4": {
+    "farmerCount": 25
+  },
+  "Choppadandi_cotton_1": {
+    "farmerCount": 22
+  },
+  "Choppadandi_cotton_2": {
+    "farmerCount": 34
+  },
+  "Choppadandi_cotton_3": {
+    "farmerCount": 34
+  },
+  "Choppadandi_cotton_4": {
+    "farmerCount": 44
+  },
+  "Choppadandi_maize_1": {
+    "farmerCount": 47
+  },
+  "Choppadandi_maize_2": {
+    "farmerCount": 41
+  },
+  "Choppadandi_maize_3": {
+    "farmerCount": 34
+  },
+  "Choppadandi_maize_4": {
+    "farmerCount": 29
+  },
+  "Choppadandi_turmeric_1": {
+    "farmerCount": 14
+  },
+  "Choppadandi_turmeric_2": {
+    "farmerCount": 34
+  },
+  "Choppadandi_turmeric_3": {
+    "farmerCount": 37
+  },
+  "Choppadandi_turmeric_4": {
+    "farmerCount": 22
+  },
+  "Choppadandi_red_chilli_1": {
+    "farmerCount": 43
+  },
+  "Choppadandi_red_chilli_2": {
+    "farmerCount": 33
+  },
+  "Choppadandi_red_chilli_3": {
+    "farmerCount": 32
+  },
+  "Choppadandi_red_chilli_4": {
+    "farmerCount": 16
+  },
+  "Gangadhara_paddy_1": {
+    "farmerCount": 12
+  },
+  "Gangadhara_paddy_2": {
+    "farmerCount": 43
+  },
+  "Gangadhara_paddy_3": {
+    "farmerCount": 26
+  },
+  "Gangadhara_paddy_4": {
+    "farmerCount": 19
+  },
+  "Gangadhara_cotton_1": {
+    "farmerCount": 51
+  },
+  "Gangadhara_cotton_2": {
+    "farmerCount": 23
+  },
+  "Gangadhara_cotton_3": {
+    "farmerCount": 27
+  },
+  "Gangadhara_cotton_4": {
+    "farmerCount": 17
+  },
+  "Gangadhara_maize_1": {
+    "farmerCount": 41
+  },
+  "Gangadhara_maize_2": {
+    "farmerCount": 40
+  },
+  "Gangadhara_maize_3": {
+    "farmerCount": 27
+  },
+  "Gangadhara_maize_4": {
+    "farmerCount": 31
+  },
+  "Gangadhara_turmeric_1": {
+    "farmerCount": 20
+  },
+  "Gangadhara_turmeric_2": {
+    "farmerCount": 40
+  },
+  "Gangadhara_turmeric_3": {
+    "farmerCount": 47
+  },
+  "Gangadhara_turmeric_4": {
+    "farmerCount": 20
+  },
+  "Gangadhara_red_chilli_1": {
+    "farmerCount": 12
+  },
+  "Gangadhara_red_chilli_2": {
+    "farmerCount": 14
+  },
+  "Gangadhara_red_chilli_3": {
+    "farmerCount": 16
+  },
+  "Gangadhara_red_chilli_4": {
+    "farmerCount": 40
+  },
+  "Manakondur_paddy_1": {
+    "farmerCount": 35
+  },
+  "Manakondur_paddy_2": {
+    "farmerCount": 28
+  },
+  "Manakondur_paddy_3": {
+    "farmerCount": 16
+  },
+  "Manakondur_paddy_4": {
+    "farmerCount": 48
+  },
+  "Manakondur_cotton_1": {
+    "farmerCount": 27
+  },
+  "Manakondur_cotton_2": {
+    "farmerCount": 15
+  },
+  "Manakondur_cotton_3": {
+    "farmerCount": 37
+  },
+  "Manakondur_cotton_4": {
+    "farmerCount": 28
+  },
+  "Manakondur_maize_1": {
+    "farmerCount": 38
+  },
+  "Manakondur_maize_2": {
+    "farmerCount": 17
+  },
+  "Manakondur_maize_3": {
+    "farmerCount": 15
+  },
+  "Manakondur_maize_4": {
+    "farmerCount": 14
+  },
+  "Manakondur_turmeric_1": {
+    "farmerCount": 29
+  },
+  "Manakondur_turmeric_2": {
+    "farmerCount": 22
+  },
+  "Manakondur_turmeric_3": {
+    "farmerCount": 15
+  },
+  "Manakondur_turmeric_4": {
+    "farmerCount": 40
+  },
+  "Manakondur_red_chilli_1": {
+    "farmerCount": 29
+  },
+  "Manakondur_red_chilli_2": {
+    "farmerCount": 45
+  },
+  "Manakondur_red_chilli_3": {
+    "farmerCount": 24
+  },
+  "Manakondur_red_chilli_4": {
+    "farmerCount": 15
+  },
+  "Veenavanka_paddy_1": {
+    "farmerCount": 49
+  },
+  "Veenavanka_paddy_2": {
+    "farmerCount": 31
+  },
+  "Veenavanka_paddy_3": {
+    "farmerCount": 20
+  },
+  "Veenavanka_paddy_4": {
+    "farmerCount": 13
+  },
+  "Veenavanka_cotton_1": {
+    "farmerCount": 23
+  },
+  "Veenavanka_cotton_2": {
+    "farmerCount": 22
+  },
+  "Veenavanka_cotton_3": {
+    "farmerCount": 30
+  },
+  "Veenavanka_cotton_4": {
+    "farmerCount": 16
+  },
+  "Veenavanka_maize_1": {
+    "farmerCount": 16
+  },
+  "Veenavanka_maize_2": {
+    "farmerCount": 36
+  },
+  "Veenavanka_maize_3": {
+    "farmerCount": 16
+  },
+  "Veenavanka_maize_4": {
+    "farmerCount": 28
+  },
+  "Veenavanka_turmeric_1": {
+    "farmerCount": 27
+  },
+  "Veenavanka_turmeric_2": {
+    "farmerCount": 30
+  },
+  "Veenavanka_turmeric_3": {
+    "farmerCount": 29
+  },
+  "Veenavanka_turmeric_4": {
+    "farmerCount": 32
+  },
+  "Veenavanka_red_chilli_1": {
+    "farmerCount": 31
+  },
+  "Veenavanka_red_chilli_2": {
+    "farmerCount": 42
+  },
+  "Veenavanka_red_chilli_3": {
+    "farmerCount": 43
+  },
+  "Veenavanka_red_chilli_4": {
+    "farmerCount": 27
+  },
+  "Nizamabad North_paddy_1": {
+    "farmerCount": 30
+  },
+  "Nizamabad North_paddy_2": {
+    "farmerCount": 44
+  },
+  "Nizamabad North_paddy_3": {
+    "farmerCount": 50
+  },
+  "Nizamabad North_paddy_4": {
+    "farmerCount": 12
+  },
+  "Nizamabad North_cotton_1": {
+    "farmerCount": 28
+  },
+  "Nizamabad North_cotton_2": {
+    "farmerCount": 22
+  },
+  "Nizamabad North_cotton_3": {
+    "farmerCount": 44
+  },
+  "Nizamabad North_cotton_4": {
+    "farmerCount": 29
+  },
+  "Nizamabad North_maize_1": {
+    "farmerCount": 22
+  },
+  "Nizamabad North_maize_2": {
+    "farmerCount": 17
+  },
+  "Nizamabad North_maize_3": {
+    "farmerCount": 15
+  },
+  "Nizamabad North_maize_4": {
+    "farmerCount": 32
+  },
+  "Nizamabad North_turmeric_1": {
+    "farmerCount": 49
+  },
+  "Nizamabad North_turmeric_2": {
+    "farmerCount": 25
+  },
+  "Nizamabad North_turmeric_3": {
+    "farmerCount": 38
+  },
+  "Nizamabad North_turmeric_4": {
+    "farmerCount": 48
+  },
+  "Nizamabad North_red_chilli_1": {
+    "farmerCount": 47
+  },
+  "Nizamabad North_red_chilli_2": {
+    "farmerCount": 30
+  },
+  "Nizamabad North_red_chilli_3": {
+    "farmerCount": 21
+  },
+  "Nizamabad North_red_chilli_4": {
+    "farmerCount": 25
+  },
+  "Nizamabad South_paddy_1": {
+    "farmerCount": 42
+  },
+  "Nizamabad South_paddy_2": {
+    "farmerCount": 13
+  },
+  "Nizamabad South_paddy_3": {
+    "farmerCount": 19
+  },
+  "Nizamabad South_paddy_4": {
+    "farmerCount": 30
+  },
+  "Nizamabad South_cotton_1": {
+    "farmerCount": 48
+  },
+  "Nizamabad South_cotton_2": {
+    "farmerCount": 17
+  },
+  "Nizamabad South_cotton_3": {
+    "farmerCount": 48
+  },
+  "Nizamabad South_cotton_4": {
+    "farmerCount": 45
+  },
+  "Nizamabad South_maize_1": {
+    "farmerCount": 19
+  },
+  "Nizamabad South_maize_2": {
+    "farmerCount": 40
+  },
+  "Nizamabad South_maize_3": {
+    "farmerCount": 27
+  },
+  "Nizamabad South_maize_4": {
+    "farmerCount": 48
+  },
+  "Nizamabad South_turmeric_1": {
+    "farmerCount": 48
+  },
+  "Nizamabad South_turmeric_2": {
+    "farmerCount": 27
+  },
+  "Nizamabad South_turmeric_3": {
+    "farmerCount": 20
+  },
+  "Nizamabad South_turmeric_4": {
+    "farmerCount": 45
+  },
+  "Nizamabad South_red_chilli_1": {
+    "farmerCount": 22
+  },
+  "Nizamabad South_red_chilli_2": {
+    "farmerCount": 43
+  },
+  "Nizamabad South_red_chilli_3": {
+    "farmerCount": 16
+  },
+  "Nizamabad South_red_chilli_4": {
+    "farmerCount": 40
+  },
+  "Armoor_paddy_1": {
+    "farmerCount": 36
+  },
+  "Armoor_paddy_2": {
+    "farmerCount": 12
+  },
+  "Armoor_paddy_3": {
+    "farmerCount": 26
+  },
+  "Armoor_paddy_4": {
+    "farmerCount": 33
+  },
+  "Armoor_cotton_1": {
+    "farmerCount": 41
+  },
+  "Armoor_cotton_2": {
+    "farmerCount": 15
+  },
+  "Armoor_cotton_3": {
+    "farmerCount": 22
+  },
+  "Armoor_cotton_4": {
+    "farmerCount": 22
+  },
+  "Armoor_maize_1": {
+    "farmerCount": 37
+  },
+  "Armoor_maize_2": {
+    "farmerCount": 29
+  },
+  "Armoor_maize_3": {
+    "farmerCount": 35
+  },
+  "Armoor_maize_4": {
+    "farmerCount": 34
+  },
+  "Armoor_turmeric_1": {
+    "farmerCount": 25
+  },
+  "Armoor_turmeric_2": {
+    "farmerCount": 17
+  },
+  "Armoor_turmeric_3": {
+    "farmerCount": 12
+  },
+  "Armoor_turmeric_4": {
+    "farmerCount": 26
+  },
+  "Armoor_red_chilli_1": {
+    "farmerCount": 46
+  },
+  "Armoor_red_chilli_2": {
+    "farmerCount": 17
+  },
+  "Armoor_red_chilli_3": {
+    "farmerCount": 29
+  },
+  "Armoor_red_chilli_4": {
+    "farmerCount": 27
+  },
+  "Bodhan_paddy_1": {
+    "farmerCount": 48
+  },
+  "Bodhan_paddy_2": {
+    "farmerCount": 36
+  },
+  "Bodhan_paddy_3": {
+    "farmerCount": 23
+  },
+  "Bodhan_paddy_4": {
+    "farmerCount": 14
+  },
+  "Bodhan_cotton_1": {
+    "farmerCount": 36
+  },
+  "Bodhan_cotton_2": {
+    "farmerCount": 48
+  },
+  "Bodhan_cotton_3": {
+    "farmerCount": 33
+  },
+  "Bodhan_cotton_4": {
+    "farmerCount": 25
+  },
+  "Bodhan_maize_1": {
+    "farmerCount": 40
+  },
+  "Bodhan_maize_2": {
+    "farmerCount": 27
+  },
+  "Bodhan_maize_3": {
+    "farmerCount": 17
+  },
+  "Bodhan_maize_4": {
+    "farmerCount": 22
+  },
+  "Bodhan_turmeric_1": {
+    "farmerCount": 31
+  },
+  "Bodhan_turmeric_2": {
+    "farmerCount": 34
+  },
+  "Bodhan_turmeric_3": {
+    "farmerCount": 42
+  },
+  "Bodhan_turmeric_4": {
+    "farmerCount": 44
+  },
+  "Bodhan_red_chilli_1": {
+    "farmerCount": 21
+  },
+  "Bodhan_red_chilli_2": {
+    "farmerCount": 42
+  },
+  "Bodhan_red_chilli_3": {
+    "farmerCount": 20
+  },
+  "Bodhan_red_chilli_4": {
+    "farmerCount": 14
+  },
+  "Dichpally_paddy_1": {
+    "farmerCount": 31
+  },
+  "Dichpally_paddy_2": {
+    "farmerCount": 41
+  },
+  "Dichpally_paddy_3": {
+    "farmerCount": 38
+  },
+  "Dichpally_paddy_4": {
+    "farmerCount": 40
+  },
+  "Dichpally_cotton_1": {
+    "farmerCount": 27
+  },
+  "Dichpally_cotton_2": {
+    "farmerCount": 46
+  },
+  "Dichpally_cotton_3": {
+    "farmerCount": 40
+  },
+  "Dichpally_cotton_4": {
+    "farmerCount": 14
+  },
+  "Dichpally_maize_1": {
+    "farmerCount": 26
+  },
+  "Dichpally_maize_2": {
+    "farmerCount": 15
+  },
+  "Dichpally_maize_3": {
+    "farmerCount": 25
+  },
+  "Dichpally_maize_4": {
+    "farmerCount": 37
+  },
+  "Dichpally_turmeric_1": {
+    "farmerCount": 26
+  },
+  "Dichpally_turmeric_2": {
+    "farmerCount": 17
+  },
+  "Dichpally_turmeric_3": {
+    "farmerCount": 16
+  },
+  "Dichpally_turmeric_4": {
+    "farmerCount": 34
+  },
+  "Dichpally_red_chilli_1": {
+    "farmerCount": 43
+  },
+  "Dichpally_red_chilli_2": {
+    "farmerCount": 50
+  },
+  "Dichpally_red_chilli_3": {
+    "farmerCount": 35
+  },
+  "Dichpally_red_chilli_4": {
+    "farmerCount": 50
+  },
+  "Nalgonda_paddy_1": {
+    "farmerCount": 27
+  },
+  "Nalgonda_paddy_2": {
+    "farmerCount": 12
+  },
+  "Nalgonda_paddy_3": {
+    "farmerCount": 25
+  },
+  "Nalgonda_paddy_4": {
+    "farmerCount": 15
+  },
+  "Nalgonda_cotton_1": {
+    "farmerCount": 42
+  },
+  "Nalgonda_cotton_2": {
+    "farmerCount": 24
+  },
+  "Nalgonda_cotton_3": {
+    "farmerCount": 36
+  },
+  "Nalgonda_cotton_4": {
+    "farmerCount": 31
+  },
+  "Nalgonda_maize_1": {
+    "farmerCount": 27
+  },
+  "Nalgonda_maize_2": {
+    "farmerCount": 50
+  },
+  "Nalgonda_maize_3": {
+    "farmerCount": 24
+  },
+  "Nalgonda_maize_4": {
+    "farmerCount": 24
+  },
+  "Nalgonda_turmeric_1": {
+    "farmerCount": 21
+  },
+  "Nalgonda_turmeric_2": {
+    "farmerCount": 36
+  },
+  "Nalgonda_turmeric_3": {
+    "farmerCount": 21
+  },
+  "Nalgonda_turmeric_4": {
+    "farmerCount": 14
+  },
+  "Nalgonda_red_chilli_1": {
+    "farmerCount": 30
+  },
+  "Nalgonda_red_chilli_2": {
+    "farmerCount": 45
+  },
+  "Nalgonda_red_chilli_3": {
+    "farmerCount": 22
+  },
+  "Nalgonda_red_chilli_4": {
+    "farmerCount": 31
+  },
+  "Miryalaguda_paddy_1": {
+    "farmerCount": 15
+  },
+  "Miryalaguda_paddy_2": {
+    "farmerCount": 23
+  },
+  "Miryalaguda_paddy_3": {
+    "farmerCount": 26
+  },
+  "Miryalaguda_paddy_4": {
+    "farmerCount": 42
+  },
+  "Miryalaguda_cotton_1": {
+    "farmerCount": 28
+  },
+  "Miryalaguda_cotton_2": {
+    "farmerCount": 29
+  },
+  "Miryalaguda_cotton_3": {
+    "farmerCount": 22
+  },
+  "Miryalaguda_cotton_4": {
+    "farmerCount": 26
+  },
+  "Miryalaguda_maize_1": {
+    "farmerCount": 15
+  },
+  "Miryalaguda_maize_2": {
+    "farmerCount": 24
+  },
+  "Miryalaguda_maize_3": {
+    "farmerCount": 13
+  },
+  "Miryalaguda_maize_4": {
+    "farmerCount": 44
+  },
+  "Miryalaguda_turmeric_1": {
+    "farmerCount": 42
+  },
+  "Miryalaguda_turmeric_2": {
+    "farmerCount": 40
+  },
+  "Miryalaguda_turmeric_3": {
+    "farmerCount": 31
+  },
+  "Miryalaguda_turmeric_4": {
+    "farmerCount": 27
+  },
+  "Miryalaguda_red_chilli_1": {
+    "farmerCount": 22
+  },
+  "Miryalaguda_red_chilli_2": {
+    "farmerCount": 48
+  },
+  "Miryalaguda_red_chilli_3": {
+    "farmerCount": 40
+  },
+  "Miryalaguda_red_chilli_4": {
+    "farmerCount": 35
+  },
+  "Devarakonda_paddy_1": {
+    "farmerCount": 40
+  },
+  "Devarakonda_paddy_2": {
+    "farmerCount": 35
+  },
+  "Devarakonda_paddy_3": {
+    "farmerCount": 22
+  },
+  "Devarakonda_paddy_4": {
+    "farmerCount": 34
+  },
+  "Devarakonda_cotton_1": {
+    "farmerCount": 33
+  },
+  "Devarakonda_cotton_2": {
+    "farmerCount": 31
+  },
+  "Devarakonda_cotton_3": {
+    "farmerCount": 13
+  },
+  "Devarakonda_cotton_4": {
+    "farmerCount": 46
+  },
+  "Devarakonda_maize_1": {
+    "farmerCount": 28
+  },
+  "Devarakonda_maize_2": {
+    "farmerCount": 44
+  },
+  "Devarakonda_maize_3": {
+    "farmerCount": 21
+  },
+  "Devarakonda_maize_4": {
+    "farmerCount": 27
+  },
+  "Devarakonda_turmeric_1": {
+    "farmerCount": 13
+  },
+  "Devarakonda_turmeric_2": {
+    "farmerCount": 19
+  },
+  "Devarakonda_turmeric_3": {
+    "farmerCount": 17
+  },
+  "Devarakonda_turmeric_4": {
+    "farmerCount": 14
+  },
+  "Devarakonda_red_chilli_1": {
+    "farmerCount": 39
+  },
+  "Devarakonda_red_chilli_2": {
+    "farmerCount": 19
+  },
+  "Devarakonda_red_chilli_3": {
+    "farmerCount": 34
+  },
+  "Devarakonda_red_chilli_4": {
+    "farmerCount": 22
+  },
+  "Suryapet_paddy_1": {
+    "farmerCount": 39
+  },
+  "Suryapet_paddy_2": {
+    "farmerCount": 16
+  },
+  "Suryapet_paddy_3": {
+    "farmerCount": 24
+  },
+  "Suryapet_paddy_4": {
+    "farmerCount": 33
+  },
+  "Suryapet_cotton_1": {
+    "farmerCount": 46
+  },
+  "Suryapet_cotton_2": {
+    "farmerCount": 34
+  },
+  "Suryapet_cotton_3": {
+    "farmerCount": 35
+  },
+  "Suryapet_cotton_4": {
+    "farmerCount": 38
+  },
+  "Suryapet_maize_1": {
+    "farmerCount": 23
+  },
+  "Suryapet_maize_2": {
+    "farmerCount": 50
+  },
+  "Suryapet_maize_3": {
+    "farmerCount": 21
+  },
+  "Suryapet_maize_4": {
+    "farmerCount": 39
+  },
+  "Suryapet_turmeric_1": {
+    "farmerCount": 43
+  },
+  "Suryapet_turmeric_2": {
+    "farmerCount": 50
+  },
+  "Suryapet_turmeric_3": {
+    "farmerCount": 37
+  },
+  "Suryapet_turmeric_4": {
+    "farmerCount": 38
+  },
+  "Suryapet_red_chilli_1": {
+    "farmerCount": 48
+  },
+  "Suryapet_red_chilli_2": {
+    "farmerCount": 49
+  },
+  "Suryapet_red_chilli_3": {
+    "farmerCount": 46
+  },
+  "Suryapet_red_chilli_4": {
+    "farmerCount": 24
+  },
+  "Kodad_paddy_1": {
+    "farmerCount": 35
+  },
+  "Kodad_paddy_2": {
+    "farmerCount": 38
+  },
+  "Kodad_paddy_3": {
+    "farmerCount": 40
+  },
+  "Kodad_paddy_4": {
+    "farmerCount": 46
+  },
+  "Kodad_cotton_1": {
+    "farmerCount": 51
+  },
+  "Kodad_cotton_2": {
+    "farmerCount": 19
+  },
+  "Kodad_cotton_3": {
+    "farmerCount": 16
+  },
+  "Kodad_cotton_4": {
+    "farmerCount": 40
+  },
+  "Kodad_maize_1": {
+    "farmerCount": 34
+  },
+  "Kodad_maize_2": {
+    "farmerCount": 23
+  },
+  "Kodad_maize_3": {
+    "farmerCount": 42
+  },
+  "Kodad_maize_4": {
+    "farmerCount": 31
+  },
+  "Kodad_turmeric_1": {
+    "farmerCount": 25
+  },
+  "Kodad_turmeric_2": {
+    "farmerCount": 17
+  },
+  "Kodad_turmeric_3": {
+    "farmerCount": 21
+  },
+  "Kodad_turmeric_4": {
+    "farmerCount": 38
+  },
+  "Kodad_red_chilli_1": {
+    "farmerCount": 41
+  },
+  "Kodad_red_chilli_2": {
+    "farmerCount": 27
+  },
+  "Kodad_red_chilli_3": {
+    "farmerCount": 30
+  },
+  "Kodad_red_chilli_4": {
+    "farmerCount": 33
+  },
+  "Khammam_paddy_1": {
+    "farmerCount": 21
+  },
+  "Khammam_paddy_2": {
+    "farmerCount": 44
+  },
+  "Khammam_paddy_3": {
+    "farmerCount": 48
+  },
+  "Khammam_paddy_4": {
+    "farmerCount": 13
+  },
+  "Khammam_cotton_1": {
+    "farmerCount": 49
+  },
+  "Khammam_cotton_2": {
+    "farmerCount": 46
+  },
+  "Khammam_cotton_3": {
+    "farmerCount": 39
+  },
+  "Khammam_cotton_4": {
+    "farmerCount": 51
+  },
+  "Khammam_maize_1": {
+    "farmerCount": 16
+  },
+  "Khammam_maize_2": {
+    "farmerCount": 16
+  },
+  "Khammam_maize_3": {
+    "farmerCount": 47
+  },
+  "Khammam_maize_4": {
+    "farmerCount": 37
+  },
+  "Khammam_turmeric_1": {
+    "farmerCount": 49
+  },
+  "Khammam_turmeric_2": {
+    "farmerCount": 32
+  },
+  "Khammam_turmeric_3": {
+    "farmerCount": 35
+  },
+  "Khammam_turmeric_4": {
+    "farmerCount": 41
+  },
+  "Khammam_red_chilli_1": {
+    "farmerCount": 27
+  },
+  "Khammam_red_chilli_2": {
+    "farmerCount": 12
+  },
+  "Khammam_red_chilli_3": {
+    "farmerCount": 31
+  },
+  "Khammam_red_chilli_4": {
+    "farmerCount": 36
+  },
+  "Wyra_paddy_1": {
+    "farmerCount": 38
+  },
+  "Wyra_paddy_2": {
+    "farmerCount": 29
+  },
+  "Wyra_paddy_3": {
+    "farmerCount": 24
+  },
+  "Wyra_paddy_4": {
+    "farmerCount": 44
+  },
+  "Wyra_cotton_1": {
+    "farmerCount": 16
+  },
+  "Wyra_cotton_2": {
+    "farmerCount": 51
+  },
+  "Wyra_cotton_3": {
+    "farmerCount": 42
+  },
+  "Wyra_cotton_4": {
+    "farmerCount": 13
+  },
+  "Wyra_maize_1": {
+    "farmerCount": 16
+  },
+  "Wyra_maize_2": {
+    "farmerCount": 51
+  },
+  "Wyra_maize_3": {
+    "farmerCount": 41
+  },
+  "Wyra_maize_4": {
+    "farmerCount": 47
+  },
+  "Wyra_turmeric_1": {
+    "farmerCount": 25
+  },
+  "Wyra_turmeric_2": {
+    "farmerCount": 23
+  },
+  "Wyra_turmeric_3": {
+    "farmerCount": 20
+  },
+  "Wyra_turmeric_4": {
+    "farmerCount": 13
+  },
+  "Wyra_red_chilli_1": {
+    "farmerCount": 30
+  },
+  "Wyra_red_chilli_2": {
+    "farmerCount": 33
+  },
+  "Wyra_red_chilli_3": {
+    "farmerCount": 27
+  },
+  "Wyra_red_chilli_4": {
+    "farmerCount": 40
+  },
+  "Sathupalli_paddy_1": {
+    "farmerCount": 44
+  },
+  "Sathupalli_paddy_2": {
+    "farmerCount": 19
+  },
+  "Sathupalli_paddy_3": {
+    "farmerCount": 38
+  },
+  "Sathupalli_paddy_4": {
+    "farmerCount": 26
+  },
+  "Sathupalli_cotton_1": {
+    "farmerCount": 45
+  },
+  "Sathupalli_cotton_2": {
+    "farmerCount": 16
+  },
+  "Sathupalli_cotton_3": {
+    "farmerCount": 44
+  },
+  "Sathupalli_cotton_4": {
+    "farmerCount": 22
+  },
+  "Sathupalli_maize_1": {
+    "farmerCount": 43
+  },
+  "Sathupalli_maize_2": {
+    "farmerCount": 40
+  },
+  "Sathupalli_maize_3": {
+    "farmerCount": 44
+  },
+  "Sathupalli_maize_4": {
+    "farmerCount": 47
+  },
+  "Sathupalli_turmeric_1": {
+    "farmerCount": 43
+  },
+  "Sathupalli_turmeric_2": {
+    "farmerCount": 13
+  },
+  "Sathupalli_turmeric_3": {
+    "farmerCount": 27
+  },
+  "Sathupalli_turmeric_4": {
+    "farmerCount": 14
+  },
+  "Sathupalli_red_chilli_1": {
+    "farmerCount": 41
+  },
+  "Sathupalli_red_chilli_2": {
+    "farmerCount": 46
+  },
+  "Sathupalli_red_chilli_3": {
+    "farmerCount": 13
+  },
+  "Sathupalli_red_chilli_4": {
+    "farmerCount": 14
+  },
+  "Madhira_paddy_1": {
+    "farmerCount": 41
+  },
+  "Madhira_paddy_2": {
+    "farmerCount": 16
+  },
+  "Madhira_paddy_3": {
+    "farmerCount": 23
+  },
+  "Madhira_paddy_4": {
+    "farmerCount": 15
+  },
+  "Madhira_cotton_1": {
+    "farmerCount": 50
+  },
+  "Madhira_cotton_2": {
+    "farmerCount": 51
+  },
+  "Madhira_cotton_3": {
+    "farmerCount": 38
+  },
+  "Madhira_cotton_4": {
+    "farmerCount": 22
+  },
+  "Madhira_maize_1": {
+    "farmerCount": 14
+  },
+  "Madhira_maize_2": {
+    "farmerCount": 48
+  },
+  "Madhira_maize_3": {
+    "farmerCount": 29
+  },
+  "Madhira_maize_4": {
+    "farmerCount": 15
+  },
+  "Madhira_turmeric_1": {
+    "farmerCount": 46
+  },
+  "Madhira_turmeric_2": {
+    "farmerCount": 51
+  },
+  "Madhira_turmeric_3": {
+    "farmerCount": 36
+  },
+  "Madhira_turmeric_4": {
+    "farmerCount": 12
+  },
+  "Madhira_red_chilli_1": {
+    "farmerCount": 44
+  },
+  "Madhira_red_chilli_2": {
+    "farmerCount": 16
+  },
+  "Madhira_red_chilli_3": {
+    "farmerCount": 30
+  },
+  "Madhira_red_chilli_4": {
+    "farmerCount": 33
+  },
+  "Kallur_paddy_1": {
+    "farmerCount": 46
+  },
+  "Kallur_paddy_2": {
+    "farmerCount": 38
+  },
+  "Kallur_paddy_3": {
+    "farmerCount": 27
+  },
+  "Kallur_paddy_4": {
+    "farmerCount": 49
+  },
+  "Kallur_cotton_1": {
+    "farmerCount": 50
+  },
+  "Kallur_cotton_2": {
+    "farmerCount": 45
+  },
+  "Kallur_cotton_3": {
+    "farmerCount": 30
+  },
+  "Kallur_cotton_4": {
+    "farmerCount": 49
+  },
+  "Kallur_maize_1": {
+    "farmerCount": 30
+  },
+  "Kallur_maize_2": {
+    "farmerCount": 30
+  },
+  "Kallur_maize_3": {
+    "farmerCount": 43
+  },
+  "Kallur_maize_4": {
+    "farmerCount": 13
+  },
+  "Kallur_turmeric_1": {
+    "farmerCount": 32
+  },
+  "Kallur_turmeric_2": {
+    "farmerCount": 30
+  },
+  "Kallur_turmeric_3": {
+    "farmerCount": 33
+  },
+  "Kallur_turmeric_4": {
+    "farmerCount": 22
+  },
+  "Kallur_red_chilli_1": {
+    "farmerCount": 28
+  },
+  "Kallur_red_chilli_2": {
+    "farmerCount": 34
+  },
+  "Kallur_red_chilli_3": {
+    "farmerCount": 50
+  },
+  "Kallur_red_chilli_4": {
+    "farmerCount": 48
+  }
+}
